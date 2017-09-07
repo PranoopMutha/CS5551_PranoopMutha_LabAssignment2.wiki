@@ -1,4 +1,9 @@
 ## Wire Frame
+<p>This is the wire frame diagram which shows the application in 4 different pages</p>
+* Login Page
+* Register Page
+* Home Page
+* Main Page
 ![](https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment2/blob/master/documentation/WireFrameDiagram.PNG)
 
 ## LoginPage
