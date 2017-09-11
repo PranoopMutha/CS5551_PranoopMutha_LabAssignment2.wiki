@@ -12,8 +12,11 @@ The user will enter the login name and password to get logged in. Once the user 
 ![](https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment2/blob/master/documentation/LoginPage.png)
 
 ## RegisterPage
-The user will be directed to Register Page, once he clicks the Register Button. Here the user enters the details about him/her i.e firstname, lastname,emailid,password,confirmpassword.
+The user will be directed to Register Page, once he clicks the Register Button. Here the user enters the details about him/her i.e firstname, lastname,emailid,password,confirmpassword. The details will be stored into the local storage. Refer to the below screen shots for Local storage reference.
 ![](https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment2/blob/master/documentation/Registration%20Page.PNG)
+
+![](https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment2/blob/master/documentation/LocalStorage1.PNG)
+![](https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment2/blob/master/documentation/LocalStorage2.PNG)
 
 ## HomePage
 Here the user will have the option of AutoComplete Search Box for searching the place. Once they searches the place, then the particular place will be shown with a marker and the traffic rate for that place will be shown. The red line indicates that there is more traffic, orange shows that there is medium traffic, green line shows that there is either low or no traffic.
