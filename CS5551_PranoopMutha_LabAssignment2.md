@@ -15,7 +15,15 @@ The user will enter the login name and password to get logged in. Once the user 
 The user will be directed to Register Page, once he clicks the Register Button. Here the user enters the details about him/her i.e firstname, lastname,emailid,password,confirmpassword. The details will be stored into the local storage. Refer to the below screen shots for Local storage reference.
 ![](https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment2/blob/master/documentation/Registration%20Page.PNG)
 
+## Local Storage Function on the register side:
+        Once you click the register button, the user details will be saved to the local storage. Next time the user logins in, it validates credentials. In addition, it also checks that While registering, the user name and password are not empty.
 ![](https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment2/blob/master/documentation/LocalStorage1.PNG)
+
+## RegistrationValidation
+![](https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment2/blob/master/documentation/RegistrationValidation.PNG)
+
+## Local Storage on the Login side:
+        Once you click login it checks that the user name and password are not null and also the credentials are valid.
 ![](https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment2/blob/master/documentation/LocalStorage2.PNG)
 
 ## HomePage
@@ -31,9 +39,6 @@ This page is to just display the audio and video tags.
 
 ## LogOut
 ![](https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment2/blob/master/documentation/LogOutOption.PNG)
-
-## RegistrationValidation
-![](https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment2/blob/master/documentation/RegistrationValidation.PNG)
 
 ##JS Lint
 ![](https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment2/blob/master/documentation/JSLint.png)
